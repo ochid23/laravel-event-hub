@@ -69,7 +69,7 @@
                             </div>
                         </td>
                         <td class="px-6 py-4 font-bold text-slate-800">{{ $partner->name }}</td>
-                        <td class="px-6 py-4">{{ $partner->created_at->format('d M Y, H:i') }}</td>
+                        <td class="px-6 py-4">{{ $partner->created_at ? $partner->created_at->format('d M Y, H:i') : '-' }}</td>
                         <td class="px-6 py-4">
                             <div class="flex items-center gap-2">
                                 <a href="{{ route('admin.partners.edit', $partner->id) }}" class="px-3 py-1.5 bg-amber-100 text-amber-700 rounded-lg font-bold text-xs hover:bg-amber-200 transition">Edit</a>
